@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Sports Cars - BMW & Ferrari</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>🏎️ LUXURY CARS</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#cars">Carros</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                </ul>
+            </nav>
+            <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">
+                <span class="sun">☀️</span>
+                <span class="moon">🌙</span>
+            </button>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Carros Esportivos de Luxo</h2>
+            <p>Descubra a perfeição em engenharia com BMW e Ferrari</p>
+            <a href="#cars" class="cta-button">Ver Carros</a>
+        </div>
+    </section>
+
+    <section id="cars" class="cars-section">
+        <div class="container">
+            <h2 class="section-title">Nossa Coleção Exclusiva</h2>
+            
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="bmw">BMW</button>
+                <button class="filter-btn" data-filter="ferrari">Ferrari</button>
+            </div>
+
+            <div class="cars-grid">
+                <!-- BMW Cars -->
+                <div class="car-card" data-brand="bmw">
+                    <div class="car-image">
+                        <div class="image-placeholder bmw-m4">BMW M4</div>
+                        <img class="testeImg" src="https://th.bing.com/th/id/OIP.q3KGvMbtXjiuOJZQsjpKUwHaEK?w=294&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="">
+                    </div>
+                    <div class="car-info">
+                        <div class="car-brand">BMW</div>
+                        <h3 class="car-name">BMW M4 Competition</h3>
+                        <p class="car-description">Motor V6 3.0L Biturbo, 510 cv, 0-100 km/h em 3.9s</p>
+                        <div class="car-specs">
+                            <span>🏁 510 CV</span>
+                            <span>⚡ 3.9s</span>
+                            <span>🚀 290 km/h</span>
+                        </div>
+                        <div class="car-price">R$ 789.900</div>
+                        <button class="details-btn">Ver Detalhes</button>
+                    </div>
+                </div>
+
+                <div class="car-card" data-brand="bmw">
+                    <div class="car-image">
+                        <div class="image-placeholder bmw-m8">BMW M8</div>
+                    </div>
+                    <div class="car-info">
+                        <div class="car-brand">BMW</div>
+                        <h3 class="car-name">BMW M8 Gran Coupé</h3>
+                        <p class="car-description">Motor V8 4.4L Biturbo, 625 cv, 0-100 km/h em 3.2s</p>
+                        <div class="car-specs">
+                            <span>🏁 625 CV</span>
+                            <span>⚡ 3.2s</span>
+                            <span>🚀 305 km/h</span>
+                        </div>
+                        <div class="car-price">R$ 1.249.900</div>
+                        <button class="details-btn">Ver Detalhes</button>
+                    </div>
+                </div>
+
+                <div class="car-card" data-brand="bmw">
+                    <div class="car-image">
+                        <div class="image-placeholder bmw-i8">BMW i8</div>
+                    </div>
+                    <div class="car-info">
+                        <div class="car-brand">BMW</div>
+                        <h3 class="car-name">BMW i8 Roadster</h3>
+                        <p class="car-description">Motor Híbrido 1.5L Turbo + Elétrico, 374 cv, 0-100 km/h em 4.6s</p>
+                        <div class="car-specs">
+                            <span>🏁 374 CV</span>
+                            <span>⚡ 4.6s</span>
+                            <span>🚀 250 km/h</span>
+                        </div>
+                        <div class="car-price">R$ 899.900</div>
+                        <button class="details-btn">Ver Detalhes</button>
+                    </div>
+                </div>
+
+                <!-- Ferrari Cars -->
+                <div class="car-card" data-brand="ferrari">
+                    <div class="car-image">
+                        <div class="image-placeholder ferrari-488">Ferrari 488</div>
+                    </div>
+                    <div class="car-info">
+                        <div class="car-brand">Ferrari</div>
+                        <h3 class="car-name">Ferrari 488 GTB</h3>
+                        <p class="car-description">Motor V8 3.9L Biturbo, 670 cv, 0-100 km/h em 3.0s</p>
+                        <div class="car-specs">
+                            <span>🏁 670 CV</span>
+                            <span>⚡ 3.0s</span>
+                            <span>🚀 330 km/h</span>
+                        </div>
+                        <div class="car-price">R$ 2.890.000</div>
+                        <button class="details-btn">Ver Detalhes</button>
+                    </div>
+                </div>
+
+                <div class="car-card" data-brand="ferrari">
+                    <div class="car-image">
+                        <div class="image-placeholder ferrari-f8">Ferrari F8</div>
+                    </div>
+                    <div class="car-info">
+                        <div class="car-brand">Ferrari</div>
+                        <h3 class="car-name">Ferrari F8 Tributo</h3>
+                        <p class="car-description">Motor V8 3.9L Biturbo, 720 cv, 0-100 km/h em 2.9s</p>
+                        <div class="car-specs">
+                            <span>🏁 720 CV</span>
+                            <span>⚡ 2.9s</span>
+                            <span>🚀 340 km/h</span>
+                        </div>
+                        <div class="car-price">R$ 3.450.000</div>
+                        <button class="details-btn">Ver Detalhes</button>
+                    </div>
+                </div>
+
+                <div class="car-card" data-brand="ferrari">
+                    <div class="car-image">
+                        <div class="image-placeholder ferrari-sf90">Ferrari SF90</div>
+                    </div>
+                    <div class="car-info">
+                        <div class="car-brand">Ferrari</div>
+                        <h3 class="car-name">Ferrari SF90 Stradale</h3>
+                        <p class="car-description">Motor V8 4.0L Híbrido, 1000 cv, 0-100 km/h em 2.5s</p>
+                        <div class="car-specs">
+                            <span>🏁 1000 CV</span>
+                            <span>⚡ 2.5s</span>
+                            <span>🚀 340 km/h</span>
+                        </div>
+                        <div class="car-price">R$ 5.500.000</div>
+                        <button class="details-btn">Ver Detalhes</button>
+                    </div>
+                </div>
+
+                <div class="car-card" data-brand="ferrari">
+                    <div class="car-image">
+                        <div class="image-placeholder ferrari-roma">Ferrari Roma</div>
+                    </div>
+                    <div class="car-info">
+                        <div class="car-brand">Ferrari</div>
+                        <h3 class="car-name">Ferrari Roma</h3>
+                        <p class="car-description">Motor V8 3.9L Turbo, 620 cv, 0-100 km/h em 3.4s</p>
+                        <div class="car-specs">
+                            <span>🏁 620 CV</span>
+                            <span>⚡ 3.4s</span>
+                            <span>🚀 320 km/h</span>
+                        </div>
+                        <div class="car-price">R$ 2.750.000</div>
+                        <button class="details-btn">Ver Detalhes</button>
+                    </div>
+                </div>
+
+                <div class="car-card" data-brand="bmw">
+                    <div class="car-image">
+                        <div class="image-placeholder bmw-m5">BMW M5</div>
+                    </div>
+                    <div class="car-info">
+                        <div class="car-brand">BMW</div>
+                        <h3 class="car-name">BMW M5 CS</h3>
+                        <p class="car-description">Motor V8 4.4L Biturbo, 635 cv, 0-100 km/h em 3.0s</p>
+                        <div class="car-specs">
+                            <span>🏁 635 CV</span>
+                            <span>⚡ 3.0s</span>
+                            <span>🚀 305 km/h</span>
+                        </div>
+                        <div class="car-price">R$ 1.450.000</div>
+                        <button class="details-btn">Ver Detalhes</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Visite nossa Showroom</h3>
+                    <p>📍 Av. Paulista, 1000 - São Paulo, SP</p>
+                    <p>📞 (11) 3000-0000</p>
+                    <p>📧 contato@luxurycars.com.br</p>
+                    <p>⏰ Seg-Sex: 9h às 18h | Sáb: 9h às 14h</p>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Seu Nome" required>
+                    <input type="email" placeholder="Seu E-mail" required>
+                    <input type="tel" placeholder="Seu Telefone" required>
+                    <textarea placeholder="Mensagem" rows="5" required></textarea>
+                    <button type="submit" class="submit-btn">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Luxury Cars. Todos os direitos reservados.</p>
+            <div class="social-links">
+                <a href="#" aria-label="Instagram">📷</a>
+                <a href="#" aria-label="Facebook">📘</a>
+                <a href="#" aria-label="Twitter">🐦</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
